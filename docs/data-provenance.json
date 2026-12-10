@@ -1,0 +1,18 @@
+{
+  "source": "Health Canada, Canada Vigilance Adverse Reaction Online Database",
+  "source_archive": "cvponline_extract_20260831.zip",
+  "sha256": "16c6d34610095f129d979920831f9c7eecd75b49d69131e586f3e373431d62fd",
+  "initial_receipt_start": "2024-01-01",
+  "initial_receipt_end": "2025-12-31",
+  "recovered_quoted_records": {
+    "Report_Drug.txt": 114,
+    "Reactions.txt": 6
+  },
+  "counts": {
+    "reports": 150990,
+    "report_drugs": 858051,
+    "reactions": 633062
+  },
+  "source_reports_without_initial_receipt_date": 3,
+  "note": "Child records are retained only for selected report IDs. Source counts can change between releases."
+}
