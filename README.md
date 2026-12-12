@@ -4,6 +4,8 @@ An interactive Python and Streamlit application for exploring suspected adverse 
 
 **Python 3.12 · Pandas · Streamlit · Altair · Pytest · GitHub Actions**
 
+[**Launch the live interactive dashboard**](https://canada-vigilance-analytics.streamlit.app)
+
 ## Validated public-data snapshot
 
 | Metric | Count |
@@ -98,7 +100,7 @@ The 2024–2025 window is a default, not a claim that any current extract reprod
 
 The portfolio edition standardizes package imports, measures statement coverage by source directory, and includes regression tests for the public-data conversion pipeline. The complete suite can be reproduced using the command in Quick start. GitHub Actions runs the tests on Python 3.12 without needing the full data extract.
 
-The local portfolio dashboard was validated using the public snapshot described above. The displayed screenshots were captured locally; a hosted demonstration is not yet claimed.
+The local portfolio dashboard was validated using the public snapshot described above. The displayed screenshots were captured locally. The hosted demonstration is available on [Streamlit Community Cloud](https://canada-vigilance-analytics.streamlit.app).
 
 ## Contributors
 
