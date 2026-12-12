@@ -36,7 +36,7 @@ from canada_vigilance.validation import (
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent
-DATA_DIR = PROJECT_ROOT / "data" / "raw"
+DATA_DIR = Path(globals().get("CLOUD_DATA_DIR", PROJECT_ROOT / "data" / "raw"))
 
 
 st.set_page_config(
